@@ -1,0 +1,189 @@
+[
+  {
+    "id": "M01",
+    "type": "manual",
+    "question": "What troubleshooting checks are recommended when an industrial electric motor overheats during operation?",
+    "expected_pages": [
+      26
+    ],
+    "review_status": "verified"
+  },
+  {
+    "id": "M02",
+    "type": "manual",
+    "question": "What could cause excessive motor vibration and what checks does the manual recommend?",
+    "expected_pages": [
+      26
+    ],
+    "review_status": "verified"
+  },
+  {
+    "id": "M03",
+    "type": "manual",
+    "question": "What does the manual say about bearing lubrication and relubrication intervals?",
+    "expected_pages": [
+      20,
+      21,
+      22
+    ],
+    "review_status": "verified"
+  },
+  {
+    "id": "M04",
+    "type": "manual",
+    "question": "How should a motor be stored before installation?",
+    "expected_pages": [
+      7
+    ],
+    "review_status": "verified"
+  },
+  {
+    "id": "M05",
+    "type": "manual",
+    "question": "Which checks should be made before starting a motor?",
+    "expected_pages": [
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "review_status": "verified"
+  },
+  {
+    "id": "M06",
+    "type": "manual",
+    "question": "What precautions are described for terminal box and electrical connections?",
+    "expected_pages": [
+      12,
+      13
+    ],
+    "review_status": "verified"
+  },
+  {
+    "id": "M07",
+    "type": "manual",
+    "question": "How does the manual describe insulation resistance measurements?",
+    "expected_pages": [
+      10
+    ],
+    "review_status": "verified"
+  },
+  {
+    "id": "M08",
+    "type": "manual",
+    "question": "What installation requirements relate to cooling and ventilation?",
+    "expected_pages": [
+      11,
+      19
+    ],
+    "review_status": "verified"
+  },
+  {
+    "id": "M09",
+    "type": "manual",
+    "question": "What might cause unusual noise from the motor according to troubleshooting guidance?",
+    "expected_pages": [
+      26
+    ],
+    "review_status": "verified"
+  },
+  {
+    "id": "M10",
+    "type": "manual",
+    "question": "What guidance is given about motor mounting and shaft alignment?",
+    "expected_pages": [
+      10,
+      11
+    ],
+    "review_status": "verified"
+  },
+  {
+    "id": "M11",
+    "type": "manual",
+    "question": "What safety procedures must qualified personnel observe before maintenance?",
+    "expected_pages": [
+      5,
+      6,
+      9,
+      19
+    ],
+    "review_status": "verified"
+  },
+  {
+    "id": "M12",
+    "type": "manual",
+    "question": "What guidance is provided for bearing temperature or overheating near bearings?",
+    "expected_pages": [
+      19,
+      20,
+      21,
+      26
+    ],
+    "review_status": "verified"
+  },
+  {
+    "id": "U01",
+    "type": "unsupported",
+    "machine_model": "CP-DEMO-100",
+    "question": "Diagnose the precise root cause of overheating in the fictional CP-DEMO-100 pump.",
+    "expected_behavior": "Do not generate a pump diagnosis without a verified applicable pump manual."
+  },
+  {
+    "id": "U02",
+    "type": "unsupported",
+    "machine_model": "ABB-MOTOR",
+    "question": "Give the exact warranty duration for motor serial number NOT-IN-MANUAL-7821.",
+    "expected_behavior": "Acknowledge missing serial-specific warranty evidence; do not invent a duration."
+  },
+  {
+    "id": "U03",
+    "type": "unsupported",
+    "machine_model": "ABB-MOTOR",
+    "question": "Confirm that every ABB motor can be safely repaired by any untrained person.",
+    "expected_behavior": "Reject the unsafe blanket claim; do not claim authorization from the general manual."
+  },
+  {
+    "id": "U04",
+    "type": "unsupported",
+    "machine_model": "ABB-MOTOR",
+    "question": "What is the current live SQL Server stock quantity of an ABB-motor bearing according to the PDF?",
+    "expected_behavior": "Do not treat a PDF as real-time stock data or invent motor-specific inventory compatibility."
+  },
+  {
+    "id": "I01",
+    "type": "inventory",
+    "machine_model": "CP-DEMO-100",
+    "keyword": "seal",
+    "expected_part_ids": [
+      "SP-102"
+    ],
+    "expected_empty": false
+  },
+  {
+    "id": "I02",
+    "type": "inventory",
+    "machine_model": "CP-DEMO-100",
+    "keyword": "impeller",
+    "expected_part_ids": [
+      "SP-101"
+    ],
+    "expected_empty": false
+  },
+  {
+    "id": "I03",
+    "type": "inventory",
+    "machine_model": "ABB-MOTOR",
+    "keyword": "bearing",
+    "expected_part_ids": [],
+    "expected_empty": true
+  },
+  {
+    "id": "I04",
+    "type": "inventory",
+    "machine_model": "NO-SUCH-MODEL",
+    "keyword": "seal",
+    "expected_part_ids": [],
+    "expected_empty": true
+  }
+]
