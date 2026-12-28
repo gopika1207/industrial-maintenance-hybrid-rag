@@ -1,0 +1,2 @@
+manufacturer,model_scope,applicable_models,equipment_type,manual_filename,document_applicability,chunks_filename,embeddings_filename
+GRUNDFOS,exact,CR 1,Centrifugal Pump,Grundfos_CR_CRI_CRN.pdf,"Installation and operating instructions for GRUNDFOS CR, CRI and CRN multistage in-line centrifugal pumps; this synthetic asset is limited to the explicitly listed CR 1 family.",grundfos_cr_cri_crn.jsonl,grundfos_cr_cri_crn.npy

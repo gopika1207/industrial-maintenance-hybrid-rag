@@ -1,0 +1,152 @@
+[
+  {
+    "part_id": "SP-102",
+    "part_name": "Mechanical Seal",
+    "compatible_model": "CP-DEMO-100",
+    "stock_qty": 12,
+    "reorder_level": 4,
+    "warehouse": "WH-A",
+    "rack": "A2",
+    "unit": "pcs"
+  },
+  {
+    "part_id": "SP-112",
+    "part_name": "O-ring Set",
+    "compatible_model": "CP-DEMO-100",
+    "stock_qty": 20,
+    "reorder_level": 5,
+    "warehouse": "WH-B",
+    "rack": "D3",
+    "unit": "pcs"
+  },
+  {
+    "part_id": "SP-115",
+    "part_name": "Lubrication Cartridge",
+    "compatible_model": "CP-DEMO-100",
+    "stock_qty": 14,
+    "reorder_level": 4,
+    "warehouse": "WH-C",
+    "rack": "E3",
+    "unit": "pcs"
+  },
+  {
+    "part_id": "SP-105",
+    "part_name": "Gasket Kit",
+    "compatible_model": "CP-DEMO-100",
+    "stock_qty": 24,
+    "reorder_level": 8,
+    "warehouse": "WH-A",
+    "rack": "B2",
+    "unit": "pcs"
+  },
+  {
+    "part_id": "SP-108",
+    "part_name": "Flow Sensor",
+    "compatible_model": "CP-DEMO-100",
+    "stock_qty": 5,
+    "reorder_level": 2,
+    "warehouse": "WH-B",
+    "rack": "C2",
+    "unit": "pcs"
+  },
+  {
+    "part_id": "SP-107",
+    "part_name": "Pressure Gauge",
+    "compatible_model": "CP-DEMO-100",
+    "stock_qty": 9,
+    "reorder_level": 3,
+    "warehouse": "WH-B",
+    "rack": "C1",
+    "unit": "pcs"
+  },
+  {
+    "part_id": "SP-101",
+    "part_name": "Impeller",
+    "compatible_model": "CP-DEMO-100",
+    "stock_qty": 8,
+    "reorder_level": 3,
+    "warehouse": "WH-A",
+    "rack": "A1",
+    "unit": "pcs"
+  },
+  {
+    "part_id": "SP-109",
+    "part_name": "Temperature Sensor",
+    "compatible_model": "CP-DEMO-100",
+    "stock_qty": 6,
+    "reorder_level": 2,
+    "warehouse": "WH-B",
+    "rack": "C3",
+    "unit": "pcs"
+  },
+  {
+    "part_id": "SP-114",
+    "part_name": "Pump Check Valve",
+    "compatible_model": "CP-DEMO-100",
+    "stock_qty": 8,
+    "reorder_level": 3,
+    "warehouse": "WH-C",
+    "rack": "E2",
+    "unit": "pcs"
+  },
+  {
+    "part_id": "SP-104",
+    "part_name": "Suction Strainer",
+    "compatible_model": "CP-DEMO-100",
+    "stock_qty": 10,
+    "reorder_level": 3,
+    "warehouse": "WH-A",
+    "rack": "B1",
+    "unit": "pcs"
+  },
+  {
+    "part_id": "SP-103",
+    "part_name": "Bearing Set",
+    "compatible_model": "CP-DEMO-100",
+    "stock_qty": 6,
+    "reorder_level": 3,
+    "warehouse": "WH-A",
+    "rack": "A3",
+    "unit": "pcs"
+  },
+  {
+    "part_id": "SP-113",
+    "part_name": "Motor Capacitor",
+    "compatible_model": "CP-DEMO-100",
+    "stock_qty": 6,
+    "reorder_level": 2,
+    "warehouse": "WH-C",
+    "rack": "E1",
+    "unit": "pcs"
+  },
+  {
+    "part_id": "SP-106",
+    "part_name": "Coupling Insert",
+    "compatible_model": "CP-DEMO-100",
+    "stock_qty": 7,
+    "reorder_level": 3,
+    "warehouse": "WH-A",
+    "rack": "B3",
+    "unit": "pcs"
+  },
+  {
+    "part_id": "SP-110",
+    "part_name": "Vibration Sensor",
+    "compatible_model": "CP-DEMO-100",
+    "stock_qty": 4,
+    "reorder_level": 2,
+    "warehouse": "WH-B",
+    "rack": "D1",
+    "unit": "pcs"
+  },
+  {
+    "part_id": "SP-111",
+    "part_name": "Shaft Sleeve",
+    "compatible_model": "CP-DEMO-100",
+    "stock_qty": 3,
+    "reorder_level": 2,
+    "warehouse": "WH-B",
+    "rack": "D2",
+    "unit": "pcs"
+  }
+]

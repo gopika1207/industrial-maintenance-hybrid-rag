@@ -1,0 +1,37 @@
+machine_id,fault_code,symptom,reported_date
+PUMP-001,D06,Motor does not start,2026-02-24T00:00:00.000Z
+PUMP-003,D06,Motor does not start,2026-06-24T00:00:00.000Z
+PUMP-003,D03,Excessive vibration,2026-12-03T00:00:00.000Z
+PUMP-002,D02,High bearing temperature,2026-01-15T00:00:00.000Z
+PUMP-005,D01,Low output flow,2026-09-02T00:00:00.000Z
+PUMP-001,D04,Seal leakage,2026-06-04T00:00:00.000Z
+PUMP-002,D04,Seal leakage,2026-08-03T00:00:00.000Z
+PUMP-001,D01,Low output flow,2026-12-01T00:00:00.000Z
+PUMP-003,D05,Cavitation-like noise,2026-08-13T00:00:00.000Z
+PUMP-002,D03,Excessive vibration,2026-09-22T00:00:00.000Z
+PUMP-001,D01,Low output flow,2026-01-05T00:00:00.000Z
+PUMP-002,D05,Cavitation-like noise,2026-06-14T00:00:00.000Z
+PUMP-002,D01,Low output flow,2026-03-06T00:00:00.000Z
+PUMP-004,D03,Excessive vibration,2026-03-26T00:00:00.000Z
+PUMP-003,D03,Excessive vibration,2026-01-25T00:00:00.000Z
+PUMP-004,D04,Seal leakage,2026-02-04T00:00:00.000Z
+PUMP-001,D03,Excessive vibration,2026-07-24T00:00:00.000Z
+PUMP-001,D05,Cavitation-like noise,2026-04-15T00:00:00.000Z
+PUMP-004,D02,High bearing temperature,2026-05-15T00:00:00.000Z
+PUMP-005,D02,High bearing temperature,2026-07-14T00:00:00.000Z
+PUMP-004,D05,Cavitation-like noise,2026-10-12T00:00:00.000Z
+PUMP-004,D01,Low output flow,2026-07-04T00:00:00.000Z
+PUMP-003,D04,Seal leakage,2026-10-02T00:00:00.000Z
+PUMP-003,D02,High bearing temperature,2026-03-16T00:00:00.000Z
+PUMP-005,D03,Excessive vibration,2026-05-25T00:00:00.000Z
+PUMP-004,D04,Seal leakage,2026-12-04T00:00:00.000Z
+PUMP-005,D05,Cavitation-like noise,2026-12-05T00:00:00.000Z
+PUMP-002,D06,Motor does not start,2026-04-25T00:00:00.000Z
+PUMP-004,D06,Motor does not start,2026-08-23T00:00:00.000Z
+PUMP-005,D04,Seal leakage,2026-04-05T00:00:00.000Z
+PUMP-001,D02,High bearing temperature,2026-09-12T00:00:00.000Z
+PUMP-005,D05,Cavitation-like noise,2026-02-14T00:00:00.000Z
+PUMP-005,D06,Motor does not start,2026-10-22T00:00:00.000Z
+PUMP-003,D01,Low output flow,2026-05-05T00:00:00.000Z
+PUMP-002,D02,High bearing temperature,2026-12-02T00:00:00.000Z
+DEMO-GRUNDFOS-001,D03,Excessive vibration (synthetic demonstration),2026-12-27T00:00:00.000Z
