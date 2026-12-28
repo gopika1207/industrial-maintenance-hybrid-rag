@@ -229,3 +229,41 @@ __marimo__/
 .venv-mcp/
 __pycache__/
 *.pyc
+
+# Local maintenance project artifacts
+backups/
+*backup*
+*_before_*
+*.bak
+evaluation/results/
+*.pem
+*.key
+credentials*.json
+secrets*.json
+
+# Manufacturer materials and local retrieval artifacts
+/manuals/
+*.pdf
+*.jsonl
+*.npy
+*.npz
+/data/manual_indexes/
+*.faiss
+*.index
+
+# Local settings, authentication and environments
+.env*
+.venv*/
+venv*/
+.envrc
+.direnv/
+.streamlit/secrets.toml
+*credentials*
+*secrets*
+*.pfx
+*.p12
+*.kdbx
+*.token
+*.odbc
+*.dsn
+.auth/

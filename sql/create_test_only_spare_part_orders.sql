@@ -1,0 +1,29 @@
+USE ManufacturingMaintenanceDB;
+GO
+
+SET NOCOUNT ON;
+SET XACT_ABORT ON;
+
+BEGIN TRANSACTION;
+
+IF OBJECT_ID(N'dbo.TEST_ONLY_SparePartOrders', N'U') IS NOT NULL
+    THROW 51020, 'dbo.TEST_ONLY_SparePartOrders already exists; refusing duplicate migration.', 1;
+
+CREATE TABLE dbo.TEST_ONLY_SparePartOrders
+(
+    OrderID BIGINT IDENTITY(1,1) NOT NULL
+        CONSTRAINT PK_TEST_ONLY_SparePartOrders PRIMARY KEY,
+    MachineID NVARCHAR(100) NOT NULL,
+    FaultCode NVARCHAR(100) NOT NULL,
+    PartID NVARCHAR(100) NOT NULL,
+    Quantity INT NOT NULL
+        CONSTRAINT CK_TEST_ONLY_SparePartOrders_Quantity CHECK (Quantity BETWEEN 1 AND 1000),
+    OrderStatus NVARCHAR(30) NOT NULL
+        CONSTRAINT DF_TEST_ONLY_SparePartOrders_Status DEFAULT N'PROTOTYPE_REQUEST',
+    CreatedAt DATETIME2(3) NOT NULL
+        CONSTRAINT DF_TEST_ONLY_SparePartOrders_CreatedAt DEFAULT SYSUTCDATETIME(),
+    RequestId UNIQUEIDENTIFIER NOT NULL
+        CONSTRAINT UQ_TEST_ONLY_SparePartOrders_RequestId UNIQUE
+);
+
+COMMIT TRANSACTION;

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "H01",
+    "type": "manual",
+    "question": "What ambient temperature range and altitude limit are specified for normal motor operation?",
+    "expected_pages": [
+      14
+    ],
+    "review_status": "verified"
+  },
+  {
+    "id": "H02",
+    "type": "manual",
+    "question": "What speed limit must be observed for the motor and its application?",
+    "expected_pages": [
+      18
+    ],
+    "review_status": "verified"
+  },
+  {
+    "id": "H03",
+    "type": "manual",
+    "question": "What information must be specified when ordering motor spare parts?",
+    "expected_pages": [
+      23
+    ],
+    "review_status": "verified"
+  },
+  {
+    "id": "H04",
+    "type": "manual",
+    "question": "What sound pressure level does the manual give for most motors at 50 Hz?",
+    "expected_pages": [
+      24
+    ],
+    "review_status": "verified"
+  }
+]
