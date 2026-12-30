@@ -1,0 +1,3 @@
+﻿ticket_id,machine_id,fault_code,symptom,root_cause,resolution,part_id,status,priority,reported_date,resolved_date,data_origin
+DEMO-MT-001,DEMO-GRUNDFOS-001,D03,Excessive vibration (synthetic demonstration),Not confirmed,Pending diagnosis,,OPEN,MEDIUM,2026-12-27,,SYNTHETIC_DEMO
+DEMO-MT-002,DEMO-GRUNDFOS-001,D04,Seal leakage (synthetic demonstration),Not confirmed,Pending diagnosis,,OPEN,HIGH,2026-12-28,,SYNTHETIC_DEMO

@@ -11,6 +11,7 @@ This local demo supports a read-only FastMCP HTTP inventory tool that queries th
 """
 
 from __future__ import annotations
+from databricks_source import load_validated_live_errors
 
 import asyncio
 import json
@@ -497,10 +498,20 @@ if "analysis" in st.session_state:
 
 st.divider()
 st.header("Databricks machine-error workflow")
-st.caption(
-    "Silver and Gold CSV files are point-in-time exports, not live Databricks connections. "
-    "Machine error logs are shown separately from manufacturer PDF evidence."
+error_data_source = st.radio(
+    "Select machine error data source",
+    ["Live Databricks SQL", "Local CSV snapshot"],
+    index=0,
+    key="error_data_source",
 )
+if error_data_source == "Live Databricks SQL":
+    st.caption(
+        "Live Silver and Gold data retrieved from Databricks SQL."
+    )
+else:
+    st.caption(
+        "Offline mode: local CSV snapshots, including synthetic demo records."
+    )
 st.caption(
     "Fault-to-manual matching requires a verified asset row and a matching entry in "
     "data/manufacturer_manual_registry.csv. No manufacturer or model applicability is "
@@ -510,7 +521,7 @@ st.caption(
 missing_error_exports = [
     str(path.relative_to(ROOT)) for path in (SILVER_ERRORS_PATH, GOLD_ERRORS_PATH) if not path.is_file()
 ]
-if missing_error_exports:
+if error_data_source == "Local CSV snapshot" and missing_error_exports:
     st.error("Missing required Databricks CSV export(s): " + ", ".join(missing_error_exports))
     st.markdown(
         "Export each query result as CSV from Databricks; do not edit or recreate the "
@@ -533,15 +544,35 @@ if missing_error_exports:
     )
 else:
     try:
-        silver_logs, top_errors = load_error_exports(SILVER_ERRORS_PATH, GOLD_ERRORS_PATH)
+        if error_data_source == "Live Databricks SQL":
+            if st.button("Refresh live Databricks data"):
+                st.session_state.pop("live_error_data", None)
+                st.session_state.pop("selected_fault_analysis", None)
+
+            if "live_error_data" not in st.session_state:
+                st.session_state["live_error_data"] = (
+                    load_validated_live_errors()
+                )
+
+            silver_logs, top_errors = st.session_state["live_error_data"]
+
+        else:
+            silver_logs, top_errors = load_error_exports(
+                SILVER_ERRORS_PATH, GOLD_ERRORS_PATH
+            )
     except ExportValidationError as exc:
         st.error(f"Invalid Databricks CSV export: {exc}")
     except OSError as exc:
         st.error(f"Could not read Databricks CSV exports: {exc}")
+    except Exception:
+        st.error(
+            "Data retrieval failed. Check Databricks authentication, "
+            "warehouse status and connection settings."
+        )
     else:
         st.subheader("Top 5 machine errors")
         st.dataframe(top_errors, hide_index=True, use_container_width=True)
-        st.caption("Snapshot from the Gold table; refresh by exporting the table again.")
+        st.caption(f"Gold data source: {error_data_source}")
         counts_by_fault = {
             str(row["fault_code"]): int(row["occurrence_count"]) for row in top_errors
         }
@@ -661,8 +692,23 @@ else:
                                             str(manual["chunks_path"]),
                                             str(manual["embeddings_path"]),
                                         )
+                                        clean_symptoms = symptoms.replace(
+                                            "(synthetic demonstration)", ""
+                                        ).strip()
+
+                                        retrieval_query = (
+                                            f"{clean_symptoms}. "
+                                            "Fault finding, troubleshooting, possible causes, "
+                                            "remedies, corrective maintenance and repair."
+                                        )
+
                                         fault_result["evidence"] = hybrid_retrieve(
-                                            query, docs, vectors, bm25, encoder
+                                            retrieval_query,
+                                            docs,
+                                            vectors,
+                                            bm25,
+                                            encoder,
+                                            top_k=10,
                                         )
                                         if not fault_result["evidence"]:
                                             fault_result["manual_unavailable"] = True

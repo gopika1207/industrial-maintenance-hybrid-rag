@@ -1,6 +1,6 @@
-error_rank,fault_code,occurrence_count
-1,D03,7
-2,D01,6
-3,D02,6
-4,D04,6
-5,D05,6
+"error_rank","fault_code","occurrence_count"
+"1","D03","7"
+"2","D04","7"
+"3","D01","6"
+"4","D02","6"
+"5","D05","6"

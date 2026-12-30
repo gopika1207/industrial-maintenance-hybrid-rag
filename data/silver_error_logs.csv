@@ -35,3 +35,4 @@ PUMP-005,D06,Motor does not start,2026-10-22T00:00:00.000Z
 PUMP-003,D01,Low output flow,2026-05-05T00:00:00.000Z
 PUMP-002,D02,High bearing temperature,2026-12-02T00:00:00.000Z
 DEMO-GRUNDFOS-001,D03,Excessive vibration (synthetic demonstration),2026-12-27T00:00:00.000Z
+DEMO-GRUNDFOS-001,D04,Seal leakage (synthetic demonstration),2026-12-28T00:00:00.000Z
